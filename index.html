@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .opencontainer{
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container"q>
+        <h1>check datails</h1>
+        <button id="check">check now</button>
+    </div>
+
+    <div class="opencontainer" id="open">
+        <div class="contentbox">
+            <div class="conten">
+            <div class="conten-test">
+                <h1>check properly</h1>
+                <p>if every thing is correct only then click yes</p>
+            </div>
+            <span id="close">&times;</span>
+            </div>
+            <div class="close">
+                <button id="cancel">cancel</button>
+                <button id="yes">yes</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let check = document.getElementById("check")
+         let close = document.getElementById("close")
+          let cancel= document.getElementById("cancel")
+           let yes = document.getElementById("yes")
+           let open = document.getElementById("open")
+
+
+           check.addEventListener("click",()=>{
+            open.style.display="block";
+           })
+
+           close.addEventListener("click",()=>{
+            open.style.display="none";
+           })
+
+           yes.addEventListener("click",()=>{
+            open.style.display="none";
+           })
+           cancel.addEventListener("click",()=>{
+            open.style.display="none";
+            
+           })
+
+
+
+    </script>
+</body>
+</html>
